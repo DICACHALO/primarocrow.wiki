@@ -29,3 +29,4 @@ Esta aplicación deberá consumir una plataforma de servicios muy básica.
 - Informar al solicitante de la aprobación/rechazo de su solicitud.
 
 
+![Diagrama](https://i.ibb.co/VVF0xYw/Diagrama-MAYASOFT.png)
